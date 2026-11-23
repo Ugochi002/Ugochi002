@@ -22,21 +22,27 @@ Based in Port Harcourt, Nigeria.
 Open to Data Analytics, Business Intelligence and Energy Analytics opportunities.
 
 
+
 Technical Skills & Tools
-
-Category                                     |Tools
-
+  
 Data Analysis & Spreadsheets              | Microsoft Excel 
+
 Business Intelligence & Visualisation     | Power BI, Tableau 
+
 Database Management & Querying            | SQL 
+
 Programming & Data Analysis               | Python, R 
+
 Statistical Analysis                       | Statistical and analytical techniques |SPSS
+
 
 
 
 My Data Analytics Portfolio
 
 My portfolio is organised into three major areas to make it easy to explore my projects and analytical work.
+
+
 
 1.  Oil & Gas Analytics
 
@@ -50,6 +56,8 @@ I focus on applying data analytics to challenges and business questions across t
 
 Tools: Excel | Power BI | Tableau | SQL | Python
 Projects will be documented with datasets, analytical questions, methodology, visualisations and key findings.
+
+
 
 
 2. Business & General Analytics
@@ -67,7 +75,10 @@ Other Business Intelligence Projects
 Tools: Excel | Power BI | Tableau | SQL | Python
 
 
-03. Technical & Code Portfolio
+   
+   
+   
+   03. Technical & Code Portfolio
 
 This section focuses on technical analysis, database management, programming and analytical problem-solving.
 
