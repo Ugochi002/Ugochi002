@@ -1,128 +1,92 @@
- Hi, I'm Nwabueze Ugochi Christia.
+# Hi, I'm Ugochi Christia Nwabueze 
 
-Data Analyst | Economist | Energy \& Business Analytics
+### Data Analyst | Economist | Energy & Business Analytics
 
-Decoding Data. Shaping Strategy. Driving Better Decisions.
+**Decoding Data. Shaping Strategy. Driving Better Decisions.**
 
 Welcome to my GitHub portfolio!
 
 I am a Data Analyst with an academic background in Economics and training in Data Science. I am passionate about using data analytics and business intelligence to explore datasets, identify patterns, uncover meaningful insights, and support better decision-making.
 
-My work and learning interests span business intelligence, data analysis, and the energy sector, with a particular focus on developing my expertise in Oil \& Gas Analytics.
+My interests span business intelligence, data analysis, and the energy sector, with a particular focus on developing my expertise in Oil & Gas Analytics.
 
+## 👩‍💻 About Me
 
+- Background in Economics and Data Science.
+- Interested in transforming raw data into meaningful business insights.
+- Developing a specialisation in Energy and Oil & Gas Analytics.
+- Based in Port Harcourt, Nigeria.
+- Open to Data Analyst, Business Intelligence, and Energy Analytics opportunities.
 
-About Me
+## 🛠️ Technical Skills & Tools
 
-Background in Economics.
-Interested in transforming raw data into meaningful business insights.
-Developing a specialisation in Energy and Oil \& Gas Analytics.
-Interested in solving business problems through data.
-Based in Port Harcourt, Nigeria.
-Open to Data Analytics, Business Intelligence and Energy Analytics opportunities.
+| Area | Tools |
+|---|---|
+| Data Analysis & Spreadsheets | Microsoft Excel |
+| Business Intelligence & Visualisation | Power BI, Tableau |
+| Database Management & Querying | SQL |
+| Programming & Data Analysis | Python, R |
+| Statistical Analysis | SPSS |
 
+## 📁 My Portfolio Categories
 
+### 1. Oil & Gas Analytics
 
-Technical Skills & Tools
-  
-Data Analysis & Spreadsheets              | Microsoft Excel 
+My primary area of professional specialisation and development. I am building practical projects focused on applying data analytics to business and operational questions across the oil and gas value chain.
 
-Business Intelligence & Visualisation     | Power BI, Tableau 
+**Areas of focus:**
+- **Upstream:** Production performance, well performance, and field analysis.
+- **Midstream:** Pipeline performance, transportation, and distribution.
+- **Downstream:** Refinery performance, product sales, revenue, and market analysis.
 
-Database Management & Querying            | SQL 
+*Oil & Gas projects are currently in development and will be added as they are completed.*
 
-Programming & Data Analysis               | Python, R 
+### 2. Business & General Analytics
 
-Statistical Analysis                       | Statistical and analytical techniques |SPSS
+This category showcases projects that apply data analytics to different business functions and industries.
 
+**Areas covered:**
+- Sales and Marketing Analytics
+- Human Resources and Employee Attrition
+- Real Estate Analytics
+- Student Performance Analysis
+- Other Business Intelligence Projects
 
+**Featured Projects:**
 
+| Project | Tools | Repository |
+|---|---|---|
+| Sales Performance Dashboard | Microsoft Excel | [View Project](https://github.com/Ugochi002/Sales-Performance-Dashboard) |
+| Employee Attrition Analysis | Jupyter Notebook | [View Project](https://github.com/Ugochi002/Employee_Attrition) |
+| Student Performance Analysis | SQL | [View Project](https://github.com/Ugochi002/Student_Performance_Analysis_using_SQL) |
 
-My Data Analytics Portfolio
+### 3. Technical & Code Portfolio
 
-My portfolio is organised into three major areas to make it easy to explore my projects and analytical work.
+This category focuses on the technical side of data analytics, including database management, programming, data manipulation, and analytical problem-solving.
 
+**Areas of focus:**
+- SQL Database Creation and Management
+- Data Exploration and Analysis
+- Python Data Analysis
+- Data Cleaning and Transformation
+- Statistical Analysis
+- Data Manipulation and Reporting
 
+*More technical projects will be added as they are completed.*
 
-1.  Oil & Gas Analytics
+## 📊 My Approach to Data Analytics
 
-My primary area of specialisation and professional development.
-I focus on applying data analytics to challenges and business questions across the oil and gas value chain.
- 
- Portfolio areas:
-   Upstream Analytics:    Production performance, well performance, field analysis and operational monitoring.
-   Midstream Analytics:   Pipeline performance, transportation, distribution and operational analysis.
-   Downstream Analytics:  Refinery performance, product sales, revenue and market analysis.
+My projects aim to demonstrate how I:
 
-Tools: Excel | Power BI | Tableau | SQL | Python
-Projects will be documented with datasets, analytical questions, methodology, visualisations and key findings.
+1. Understand business questions and analytical objectives.
+2. Clean, organise, and prepare datasets.
+3. Explore data to identify trends and patterns.
+4. Create dashboards and visualisations.
+5. Interpret findings and communicate actionable recommendations.
 
+## 🤝 Connect With Me
 
+- **LinkedIn:** [Ugochi Christia Nwabueze](https://www.linkedin.com/in/ugochi-nwabueze-44b856346/)
+- **GitHub:** [Ugochi002](https://github.com/Ugochi002)
 
-
-2. Business & General Analytics
-
-This section showcases analytical projects across different business functions and industries.
-
-Portfolio areas:
-Sales and Marketing Analytics
-Human Resources and Employee Attrition
-Real Estate Analytics
-Quality Analysis
-Student Performance Analysis
-Other Business Intelligence Projects
-
-Tools: Excel | Power BI | Tableau | SQL | Python
-
-
-   
-   
-   
-   03. Technical & Code Portfolio
-
-This section focuses on technical analysis, database management, programming and analytical problem-solving.
-
-Portfolio areas:
-SQL Database Creation and Management
-SQL Data Exploration and Analysis
-Python Data Analysis
-Data Cleaning and Transformation
-Statistical Analysis
-Data Manipulation and Reporting
-
-Tools: SQL | Python | R
-
-
-
- Featured Projects
-
-   Project                                    Category                                                Tools 
-
-[Employee Attrition Analysis] (<https://github.com/Ugochi002/Employee_Attrition>)  Business \& General Analytics | Jupyter Notebook
-[Student Performance Analysis] (<https://github.com/Ugochi002/Student_Performance_Analysis_using_SQL>) Technical \& Code Portfolio | SQL 
-
-More projects will be added as I continue developing my portfolio.
-
-
-
-What I Aim to Do
-
-I aim to use data analytics to:
-Data cleaning and transformation.
-Identify trends and patterns.
-Solve business and operational problems.
-Develop meaningful dashboards and reports.
-Communicate insights that support informed decisions.
-Contribute to data-driven decision-making, within any sector.
-
-
- Let's Connect
-
-I'm open to connecting with data professionals, recruiters, businesses and organisations interested in analytics and business intelligence.
-
-LinkedIn: [Connect with me](<https://www.linkedin.com/in/ugochi-nwabueze-44b856346/>)
-GitHub: [Explore my repositories](<https://github.com/Ugochi002>)
-
-
-
-*Thank you for visiting my portfolio. I believe that data becomes valuable when it is transformed into insight and action.*
+I am open to learning opportunities, collaborations, and entry-level Data Analyst, Business Intelligence, and Energy Analytics opportunities.
