@@ -10,7 +10,7 @@ I am a Data Analyst with an academic background in Economics and training in Dat
 
 My interests span business intelligence, data analysis, and the energy sector, with a particular focus on developing my expertise in Oil & Gas Analytics.
 
-## 👩‍💻 About Me
+## About Me
 
 - Background in Economics and Data Science.
 - Interested in transforming raw data into meaningful business insights.
@@ -18,7 +18,7 @@ My interests span business intelligence, data analysis, and the energy sector, w
 - Based in Port Harcourt, Nigeria.
 - Open to Data Analyst, Business Intelligence, and Energy Analytics opportunities.
 
-## 🛠️ Technical Skills & Tools
+##  Technical Skills & Tools
 
 | Area | Tools |
 |---|---|
@@ -28,7 +28,7 @@ My interests span business intelligence, data analysis, and the energy sector, w
 | Programming & Data Analysis | Python, R |
 | Statistical Analysis | SPSS |
 
-## 📁 My Portfolio Categories
+##  My Portfolio Categories
 
 ### 1. Oil & Gas Analytics
 
@@ -74,7 +74,7 @@ This category focuses on the technical side of data analytics, including databas
 
 *More technical projects will be added as they are completed.*
 
-## 📊 My Approach to Data Analytics
+## My Approach to Data Analytics
 
 My projects aim to demonstrate how I:
 
@@ -84,7 +84,7 @@ My projects aim to demonstrate how I:
 4. Create dashboards and visualisations.
 5. Interpret findings and communicate actionable recommendations.
 
-## 🤝 Connect With Me
+##  Connect With Me
 
 - **LinkedIn:** [Ugochi Christia Nwabueze](https://www.linkedin.com/in/ugochi-nwabueze-44b856346/)
 - **GitHub:** [Ugochi002](https://github.com/Ugochi002)
